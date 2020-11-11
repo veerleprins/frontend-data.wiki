@@ -33,4 +33,40 @@ function filterData (dataArray) {
 ```
 
 ## RDW dataset
-For de data from the RDW ..
+To clean up the data from the RDW datasets I started to write a function in which I can clean the **string** types of the datasets to **integers** or **floats**. I did this by using the function below:
+
+```javascript
+export function cleanData(dataset) {
+  return dataset.map(column => {
+    column.chargingCapacity = +column.chargingCapacity;
+    column.parkingCapacity = +column.parkingCapacity;
+    column.location.latitude = +column.location.latitude;
+    column.location.longitude = +column.location.longitude;
+  });
+}
+```
+
+When I wrote this code I immediately realized that this function was not functional. For this reason I have rewritten this function. This function is shown below:
+
+```javascript
+export function toNumbers(dataArray, columnArr) {
+  return dataArray.forEach(arrItem => {
+    columnArr.forEach(c => {arrItem[c] = +arrItem[c];});
+  });
+}
+```
+
+In this function **toNumbers** I pass the total data array, with an array for the column names that need to be changed to floats or integers. Then this function changes the values to floats or integers for each item in the total data array (with the specific column name).   
+
+Because I not only had to change string types in the total dataset, but also in an object within the total dataset, I started writing a specific function for this. This code is shown below:
+
+```javascript
+export function toIntegersInObj (dataArray, objName, columnArr) {
+  return dataArray.forEach(arrItem => {
+    columnArr.forEach(c => {arrItem[objName][c] = +arrItem[objName][c];});
+  });
+}
+```
+
+Actually this function 'toIntegersObj' works the same as the 'toIntegers'. The only difference is that it changes the values in an object **within the total object**.
+
