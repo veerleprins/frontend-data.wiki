@@ -10,10 +10,12 @@
 
 [:pencil: Log](https://github.com/veerleprins/functional-programming/wiki/Log)   
 
-**Functional Patterns:**
+**Functional Patterns:**   
+
 [:arrow_down: Collect the Data](https://github.com/veerleprins/functional-programming/wiki/Collect-the-Datasets)   
 
 [:shower: Cleaning the Data](https://github.com/veerleprins/functional-programming/wiki/Cleaning-the-Datasets)   
 
-**Frontend Data**
+**Frontend Data**   
+
 [:twisted_rightwards_arrows: Transforming the Data]()
