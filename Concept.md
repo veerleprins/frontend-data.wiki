@@ -1,6 +1,5 @@
-The concept / theme for this data visualization is **parking an electric car in the Netherlands*.
+The concept / theme for this data visualization is **parking an electric car in the Netherlands**.
 
-<!-- <img width="400" height="300" alt="Disabled Parking Sign on the ground" src="https://user-images.githubusercontent.com/35265583/97592998-88f55100-1a01-11eb-8872-f455ea10441e.jpg"> -->
 <img width="400" height="300" alt="Charging electric car sign on green background" src="https://user-images.githubusercontent.com/35265583/97593017-8eeb3200-1a01-11eb-893a-79fbfe4c3934.jpg">
 
 
@@ -9,16 +8,18 @@ First a call was started with the support group to create a mind map. The intent
 ![De auto in de stad - Mindmap RDW data inzichten](https://user-images.githubusercontent.com/35265583/97595544-10dc5a80-1a04-11eb-8374-8a00100d662e.jpg)
 
 ## Main question
-First I came up with the idea to visualize the main question below:
+First I came up with the idea to visualize the main question below:   
+
 *What does the parking option for electric cars in public parking facilities in the Netherlands look like?*
 
-The problem with this main question is that it is a fairly complex main question. Based on the feedback I received from @razpudding, I decided to formulate my question slightly differently. I also made my research question more interesting by involving accessibility. After this my main question changed to:
+The problem with this main question is that it is a fairly complex main question. Based on the feedback I received from @razpudding, I decided to formulate my question slightly differently ([You can read my feedback here](https://github.com/veerleprins/frontend-data/wiki/Feedback)). I also made my research question more interesting by involving accessibility. After this my main question changed to:
 
 *What about parking an electric car compared to parking as a disabled person in the Netherlands?*
 
-Later I received feedback on my concept, among other things. It emerged that it is difficult to compare parking as a disabled person with parking with an electric car. For this reason I have adapted my main question again. Therefore, my main question now is:   
+Later I received feedback on my concept, among other things from the client ([You can read my feedback here](https://github.com/veerleprins/frontend-data/wiki/Feedback)). It emerged that it is difficult to compare parking as a disabled person with parking with an electric car. For this reason I have adapted my main question again. Therefore, my main question now is:   
 
-> ### **What about parking an electric car in the Netherlands?**
+> ### **What about parking an electric car in the Netherlands?**   
+
 
 ### Hypothesis / My assumption
 *I think every parking garage has at least 2 electric charging points.*   
