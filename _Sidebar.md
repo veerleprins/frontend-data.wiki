@@ -20,7 +20,7 @@
 
 [:twisted_rightwards_arrows: Transforming the Data](https://github.com/veerleprins/frontend-data/wiki/Transforming-the-Datasets)   
 
-[:bar_chart: Static Visualization](https://github.com/veerleprins/frontend-data/wiki/Static-Visualization)
+[:bar_chart: Static Visualization](https://github.com/veerleprins/frontend-data/wiki/Static-Visualization)   
 
 **Frontend Data:**   
 
