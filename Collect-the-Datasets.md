@@ -1,5 +1,9 @@
 To be able to work with the datasets, they must first be loaded into the code. To be able to do this, a server must be used as data must be retrieved.
 
+Jump to:
+* [Survey Dataset](#survey-dataset)
+* [RDW Datasets](#rdw-datasets)
+
 ### Survey dataset
 First of all, of course, I started with the survey data of the CMD-students who followed the information design semester. This was an excel file. Fortunately, [Jonah Meijers](https://github.com/theonejonahgold) had already converted this to a JSON file so that it is easier to load it into the code.
 
@@ -55,7 +59,7 @@ async function fetchAllData (url) {
 }
 ```
 
-The problem I now ran into was that I wanted to fetch two APIs. Since retrieving both datasets also takes some time, it was important to wait for this. I then solved this by writing my code like this, with the help of Jordy Fronik his code:
+The problem I now ran into was that I wanted to fetch two APIs. Since retrieving both datasets also takes some time, it was important to wait for this. I then solved this by writing my code like this, with the help of [Jordy Fronik](https://github.com/joordy/frontend-data) his code:
 
 ```javascript
 fetchData(API_1, API_2)
@@ -68,7 +72,8 @@ fetchData(API_1, API_2)
     createViz(data);
   })
 
-// Source: Jordy Fronik:
+// Function from Jordy Fronik:
+// Source: https://github.com/joordy/frontend-data
 async function fetchData(url, url2) {
   const response1 = await fetch(url);
   const dataset1 = await response1.json();
@@ -104,3 +109,5 @@ async function fetchData(url) {
   return await response.json();
 }
 ```
+
+With these lines of code, this fetch function has also become more functional. Namely, I call the function **fetchData** twice in the async await function **start**. In other words: the function **fetchData** can be used more often.

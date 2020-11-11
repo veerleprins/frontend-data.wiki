@@ -1,6 +1,6 @@
-The concept / theme for this data visualization is **the comparison of parking an electric car and parking as an invalid**.   
+The concept / theme for this data visualization is **parking an electric car in the Netherlands*.
 
-<img width="400" height="300" alt="Disabled Parking Sign on the ground" src="https://user-images.githubusercontent.com/35265583/97592998-88f55100-1a01-11eb-8872-f455ea10441e.jpg">
+<!-- <img width="400" height="300" alt="Disabled Parking Sign on the ground" src="https://user-images.githubusercontent.com/35265583/97592998-88f55100-1a01-11eb-8872-f455ea10441e.jpg"> -->
 <img width="400" height="300" alt="Charging electric car sign on green background" src="https://user-images.githubusercontent.com/35265583/97593017-8eeb3200-1a01-11eb-893a-79fbfe4c3934.jpg">
 
 
@@ -12,22 +12,24 @@ First a call was started with the support group to create a mind map. The intent
 First I came up with the idea to visualize the main question below:
 *What does the parking option for electric cars in public parking facilities in the Netherlands look like?*
 
-The problem with this main question is that it is a fairly complex main question. Based on the feedback I received from @razpudding, I decided to formulate my question slightly differently. I also made my research question more interesting by involving accessibility. My main question now is:
+The problem with this main question is that it is a fairly complex main question. Based on the feedback I received from @razpudding, I decided to formulate my question slightly differently. I also made my research question more interesting by involving accessibility. After this my main question changed to:
 
-> ### **What about parking an electric car compared to parking as a disabled person in the Netherlands?**
+*What about parking an electric car compared to parking as a disabled person in the Netherlands?*
 
+Later I received feedback on my concept, among other things. It emerged that it is difficult to compare parking as a disabled person with parking with an electric car. For this reason I have adapted my main question again. Therefore, my main question now is:   
+
+> ### **What about parking an electric car in the Netherlands?**
 
 ### Hypothesis / My assumption
-*I think there are more electric charging points available than there are disabled parking spaces.*
+*I think every parking garage has at least 2 electric charging points.*   
 
 ## Sub questions:
 For the main question I came up with a number of sub questions:
-1. *What is the ratio of parking spaces for electric cars / disabled parking spaces in the Netherlands?*   
-My assumption is that there are fewer parking spaces available for the disabled than for electric cars. So I think the ratio is 1/3.
-2. *Where are parking facilities for disabled people in the Netherlands?*   
-My assumption is that there are more parking facilities for disabled people in the big cities.
-3. *Where are parking facilities for electric cars in the Netherlands?*   
-My assumption is that there are fewer parking facilities for electric cars in the big cities.
+1. *What is the ratio of normal parking spaces and electric charging parking spaces in the Netherlands?*   
+My assumption is that there are still more normal parking spaces in the Netherlands than there are electric charging parking spaces. I think the ratio is 1/10.
+2. *Where are parking facilities for electric cars in the Netherlands?*   
+My assumption is that there are more parking facilities for electric cars in the larger cities such as Rotterdam and Amsterdam.   
+3. **
 
 ## Required datasets & variables
 To make a visualization, I will use the RDW datasets:
@@ -36,10 +38,9 @@ To make a visualization, I will use the RDW datasets:
 
 The variables I need:
 * AreaId
-* DisabledAccess
+* AreaDesc
 * ChargingPointCapacity
 * Location
-* AreaDesc
 
 ## Sketches of the visualization:
 Before creating the visualization using the code, it is important to consider how I want to create my visualization. For this reason, various sketches have been made. I have shown these below:

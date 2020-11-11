@@ -6,7 +6,9 @@
 
 [:mag: Research](https://github.com/veerleprins/frontend-data/wiki/Research)   
 
-[:bulb: Concept](https://github.com/veerleprins/frontend-data/wiki/Concept)   
+[:bulb: Concept](https://github.com/veerleprins/frontend-data/wiki/Concept)  
+
+[:point_up: Feedback](https://github.com/veerleprins/frontend-data/wiki/Feedback)
 
 [:pencil: Log](https://github.com/veerleprins/frontend-data/wiki/Log)   
 
@@ -16,6 +18,10 @@
 
 [:shower: Cleaning the Data](https://github.com/veerleprins/frontend-data/wiki/Cleaning-the-Datasets)   
 
+[ Static Visualization]()
+
 **Frontend Data**   
 
-[:twisted_rightwards_arrows: Transforming the Data]()
+[:twisted_rightwards_arrows: Transforming the Data](https://github.com/veerleprins/frontend-data/wiki/Transforming-the-Datasets)
+
+[ Interactive Visualization]()
