@@ -18,12 +18,10 @@
 
 [:shower: Cleaning the Data](https://github.com/veerleprins/frontend-data/wiki/Cleaning-the-Datasets)   
 
-[:twisted_rightwards_arrows: Transforming the Data](https://github.com/veerleprins/frontend-data/wiki/Transforming-the-Datasets)   
-
-[:bar_chart: Static Visualization](https://github.com/veerleprins/frontend-data/wiki/Static-Visualization)   
+[:twisted_rightwards_arrows: Transforming the Data](https://github.com/veerleprins/frontend-data/wiki/Transforming-the-Datasets)    
 
 **Frontend Data:**   
 
-[ Transforming the Visualization](#)
+[ Transforming in D3](#)
 
-[:chart_with_upwards_trend: Interactive Visualization](https://github.com/veerleprins/frontend-data/wiki/Interactive-Visualization)
+[:bar_chart: Visualizations](https://github.com/veerleprins/frontend-data/wiki/Visualizations)  
