@@ -33,7 +33,12 @@ function filterData (dataArray) {
 ```
 
 ## RDW dataset
-To clean up the data from the RDW datasets I started to write a function in which I can clean the **string** types of the datasets to **integers** or **floats**. I did this by using the function below:
+To clean up the data from the RDW datasets I started to write a function in which I can clean the **string** types of the datasets to **integers** or **floats**. I need this function because the values in the data set of the RDW are all **strings**. The numbers contained in these strings cannot be used if they are not 'integers' or 'floats' type. Below is an example of 1 of the objects in the RDW data array, which shows that, for example, the number of parking spaces is a string. This is before I used the functions:    
+
+<img width="447" alt="Screenshot 2020-11-13 at 14 41 42" src="https://user-images.githubusercontent.com/35265583/99078546-d9061300-25be-11eb-9b84-2f3a9a3cc4a0.png">
+
+
+First I wrote this function below:
 
 ```javascript
 export function cleanData(dataset) {
@@ -68,5 +73,6 @@ export function toIntegersInObj (dataArray, objName, columnArr) {
 }
 ```
 
-Actually this function 'toIntegersObj' works the same as the 'toIntegers'. The only difference is that it changes the values in an object **within the total object**.
+Actually this function 'toIntegersObj' works the same as the 'toIntegers'. The only difference is that it changes the values in an object **within the total object**. Below is an object from the RDW data array after applying my functions:   
 
+<img width="390" alt="Screenshot 2020-11-13 at 14 42 03" src="https://user-images.githubusercontent.com/35265583/99078742-2d10f780-25bf-11eb-9901-3d23420caa50.png">
