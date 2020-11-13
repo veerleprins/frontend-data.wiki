@@ -42,5 +42,7 @@ With the help of [Laurens' code](https://vizhub.com/Razpudding/ab747c3d46e841729
 
 Personally, I have no idea whether I should take a resit from school, but I do have the feeling that now I understand more quickly when I have to make a graph. I think that is the most important thing than getting a good / bad grade.   
 
-My Interactive bar chart:
+My Interactive bar chart:   
+
+
 ![Interactive bar chart with changing y-as when selection a new value](https://user-images.githubusercontent.com/35265583/99072024-82470c00-25b3-11eb-9ba7-4e14406ca169.gif)
