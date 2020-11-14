@@ -1,6 +1,6 @@
 The concept / theme for this data visualization is **parking an electric car in the Netherlands**.
 
-<img width="400" height="300" alt="Charging electric car sign on green background" src="https://user-images.githubusercontent.com/35265583/97593017-8eeb3200-1a01-11eb-893a-79fbfe4c3934.jpg">
+<img width="400" height="300" alt="Charging electric car sign on green background" src="https://user-images.githubusercontent.com/35265583/99088537-79aeff80-25cc-11eb-99ae-0b07fe339bd7.jpg">
 
 
 ## Mindmap
