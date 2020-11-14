@@ -6,7 +6,7 @@ For the Frontend Data course within the Information Design semester (@cmda-tt) w
 *This wiki describes my process during the @cmda-tt course Functional programming and Frontend Data.*
 
 ### Introduction
-The client for this total assignment is the Dutch daily newspaper *De Volkskrant*. The [Case page](https://github.com/veerleprins/functional-programming/wiki/Case) contains more information about the client and this case.
+The client for this total assignment is the Dutch daily newspaper *De Volkskrant*. The [Case page](https://github.com/veerleprins/frontend-data/wiki/Case) contains more information about the client and this case.
 
 This repository will work with the RDW datasets obtained from *De Volkskrant*. These datasets provided by the RDW will be used to create a interactive visualization with the JavaScript library D3. This visualization will visualize the following main question:
 
